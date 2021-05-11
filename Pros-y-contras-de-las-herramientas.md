@@ -9,6 +9,7 @@
 ## Contras
 - Curva de aprendizaje
 - Documentación con casos de uso poco practicos
+- Problemas de redireccionamiento
 
 # KRAKEN
 ## Pros
