@@ -12,6 +12,8 @@
 ## Pros
 - El resultado final de la comparación genera información visual adicional con la cantidad de pruebas exitosas, al igual que las fallidas
 - Muestra detalles que facilitan la identificación de los errores
+- Permite configurar el Threshold para adaptar los resultados.
+
 
 ## Contras
 - La implementación es mas compleja que con la herramienta RESEMBLE
