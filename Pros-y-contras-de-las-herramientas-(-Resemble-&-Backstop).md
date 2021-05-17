@@ -6,6 +6,7 @@
 
 ## Contras
 - La documentación es dispersa y toca buscar en muchos sitios para obtener ejemplos
+- La curva de aprendizaje de la herramienta
 
 # BACKSTOP
 ## Pros
@@ -13,3 +14,4 @@
 
 ## Contras
 - La implementación es mas compleja que con la herramienta RESEMBLE
+- La curva de aprendizaje de la herramienta
