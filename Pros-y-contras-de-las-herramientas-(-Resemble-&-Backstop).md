@@ -9,7 +9,7 @@
 
 # BACKSTOP
 ## Pros
-- 
+- El resultado final de la comparación genera información visual adicional con la cantidad de pruebas exitosas, al igual que las fallidas
 
 ## Contras
-- 
+- La implementación es mas compleja que con la herramienta RESEMBLE
